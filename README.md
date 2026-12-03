@@ -24,7 +24,8 @@
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
 
 <img width="1372" height="922" alt="Screenshot 2026-12-03 131148" src="https://github.com/user-attachments/assets/1535870b-2830-4b25-81c2-be34c0a66b99" />
-<img width="1372" height="922" alt="Screenshot 2026-12-03 131148" src="https://github.com/user-attachments/assets/d0509f16-b1e8-49c9-88a6-2027b0010913" />
+<img width="1032" height="687" alt="image" src="https://github.com/user-attachments/assets/740a544d-fe7b-4e8f-b331-8334fd0716ac" />
+
 
 
 
